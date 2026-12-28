@@ -35,3 +35,8 @@ A record of my daily Python and DSA practice, focusing on understanding problems
 - **Problem:** Find the difference between the product and sum of a number's digits.
 - **Core Concepts:** While loop, modulus operator, floor division, arithmetic operations.
 - **Application:** Digit-based calculations used in number manipulation problems.
+
+### Day 8: Count of Matches in Tournament
+- **Problem:** Count the total matches played until one team remains.
+- **Core Concepts:** Loop tracing, while loop, if-else, modulus operator, floor division, counter variable.
+- **Application:** Tracking tournament rounds and identifying errors in repeated calculations.
