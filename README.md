@@ -1,4 +1,4 @@
-***Practicing Python for 100 days***
+### ***Practicing Python for 100 days***
 
 A record of my daily Python and DSA practice, focusing on understanding problems, building logic, and improving my coding skills through consistent practice.
 
