@@ -41,3 +41,8 @@ A record of my daily Python and DSA practice, focusing on understanding problems
 - **Problem:** Count the total matches played until one team remains.
 - **Core Concepts:** Loop tracing, while loop, if-else, modulus operator, floor division, counter variable.
 - **Application:** Tracking tournament rounds and identifying errors in repeated calculations.
+
+### Day 9: Palindrome Number
+- **Problem:** Check whether an integer reads the same forwards and backwards.
+- **Core Concepts:** String Conversion , Slicing.
+- **Application:** Checking palindrome numbers and practising number reversal.
