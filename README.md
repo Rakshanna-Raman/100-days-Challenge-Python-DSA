@@ -46,3 +46,8 @@ A record of my daily Python and DSA practice, focusing on understanding problems
 - **Problem:** Check whether an integer reads the same forwards and backwards.
 - **Core Concepts:** String Conversion , Slicing.
 - **Application:** Checking palindrome numbers and practising number reversal.
+
+### Day 10: Power of Two
+- **Problem:** Check whether an integer is a power of 2.
+- **Core Concepts:** While loop, modulus operator, floor division, conditional statements.
+- **Application:** Understanding binary numbers and repeated division in algorithms.
