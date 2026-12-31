@@ -51,3 +51,9 @@ A record of my daily Python and DSA practice, focusing on understanding problems
 - **Problem:** Check whether an integer is a power of 2.
 - **Core Concepts:** While loop, modulus operator, floor division, conditional statements.
 - **Application:** Understanding binary numbers and repeated division in algorithms.
+
+### Day 11: Square Root of X
+
+- **Problem:** Find the integer square root of a non-negative number without using built-in square root functions.
+- **Core Concepts:** While loop, multiplication, comparison operators, increment operator.
+- **Application:** Finding square dimensions from an area and practising numerical comparisons.
